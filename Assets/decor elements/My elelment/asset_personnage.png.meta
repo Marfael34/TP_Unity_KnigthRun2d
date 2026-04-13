@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 2c43665f0adcbfe4bb96ac0a31d4c456
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 986514420360409822
+    second: Nouveau projet_0
+  - first:
+      213: 4278639875923094968
+    second: Nouveau projet_1
+  - first:
+      213: 6405892799944636302
+    second: Nouveau projet_2
+  - first:
+      213: -3394022573567773492
+    second: Nouveau projet_3
+  - first:
+      213: -7202442912854505028
+    second: Nouveau projet_4
+  - first:
+      213: 3292117172918881374
+    second: Nouveau projet_5
+  - first:
+      213: 6029197909988020824
+    second: Nouveau projet_6
+  - first:
+      213: 4639084185539032571
+    second: Nouveau projet_7
+  - first:
+      213: -8598610120182331439
+    second: Nouveau projet_8
+  - first:
+      213: 3656166238436800228
+    second: Nouveau projet_9
+  - first:
+      213: -4849704844535457153
+    second: Nouveau projet_10
+  - first:
+      213: -7996450151783685537
+    second: Nouveau projet_11
+  - first:
+      213: -8993650203953133527
+    second: Nouveau projet_12
+  - first:
+      213: 1959296270305861536
+    second: Nouveau projet_13
+  - first:
+      213: -5795855876013149233
+    second: Nouveau projet_14
+  - first:
+      213: 946908578935909856
+    second: Nouveau projet_15
+  - first:
+      213: -9168503882544712565
+    second: Nouveau projet_16
+  - first:
+      213: -2429670334587676336
+    second: Nouveau projet_17
+  - first:
+      213: 3212357814725265620
+    second: Nouveau projet_18
+  - first:
+      213: -7668835427620693437
+    second: Nouveau projet_19
+  - first:
+      213: -8358023371967704263
+    second: Nouveau projet_20
+  - first:
+      213: -750345528185683403
+    second: Nouveau projet_21
+  - first:
+      213: 8087498059727864035
+    second: Nouveau projet_22
+  - first:
+      213: -6530750494168243212
+    second: Nouveau projet_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nouveau projet_0
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 2249
+        width: 689
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2f16773adc0bd00800000000000000
+      internalID: 986514420360409822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_1
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 2249
+        width: 689
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bda7364c48c06b30800000000000000
+      internalID: 4278639875923094968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_2
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 2249
+        width: 689
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87bee9cf8d46e850800000000000000
+      internalID: 6405892799944636302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_3
+      rect:
+        serializedVersion: 2
+        x: 3956
+        y: 2249
+        width: 701
+        height: 486
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4f5de937206e0d0800000000000000
+      internalID: -3394022573567773492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_4
+      rect:
+        serializedVersion: 2
+        x: 5236
+        y: 2249
+        width: 701
+        height: 486
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb90748b458cb0c90800000000000000
+      internalID: -7202442912854505028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_5
+      rect:
+        serializedVersion: 2
+        x: 6516
+        y: 2249
+        width: 701
+        height: 486
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c0bca5023ffad20800000000000000
+      internalID: 3292117172918881374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_6
+      rect:
+        serializedVersion: 2
+        x: 7795
+        y: 2248
+        width: 705
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8521d591e830ca350800000000000000
+      internalID: 6029197909988020824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_7
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1528
+        width: 705
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5bf22ec76516040800000000000000
+      internalID: 4639084185539032571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_8
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 1528
+        width: 705
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7047037a99ba880800000000000000
+      internalID: -8598610120182331439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_9
+      rect:
+        serializedVersion: 2
+        x: 2721
+        y: 1527
+        width: 658
+        height: 511
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e63dc992df4db230800000000000000
+      internalID: 3656166238436800228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_10
+      rect:
+        serializedVersion: 2
+        x: 3997
+        y: 1527
+        width: 658
+        height: 511
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a19f3832362bcb0800000000000000
+      internalID: -4849704844535457153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_11
+      rect:
+        serializedVersion: 2
+        x: 5277
+        y: 1527
+        width: 658
+        height: 511
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52a0d634f6e60190800000000000000
+      internalID: -7996450151783685537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_12
+      rect:
+        serializedVersion: 2
+        x: 6555
+        y: 1544
+        width: 655
+        height: 516
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92801473ac2203380800000000000000
+      internalID: -8993650203953133527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_13
+      rect:
+        serializedVersion: 2
+        x: 7835
+        y: 1544
+        width: 655
+        height: 516
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af1459b391d03b10800000000000000
+      internalID: 1959296270305861536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_14
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 824
+        width: 655
+        height: 516
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc330ecd9cbf09fa0800000000000000
+      internalID: -5795855876013149233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_15
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 806
+        width: 691
+        height: 496
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0edae3ae558142d00800000000000000
+      internalID: 946908578935909856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_16
+      rect:
+        serializedVersion: 2
+        x: 2689
+        y: 806
+        width: 691
+        height: 496
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84f12fab4ee2c080800000000000000
+      internalID: -9168503882544712565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_17
+      rect:
+        serializedVersion: 2
+        x: 3965
+        y: 806
+        width: 691
+        height: 496
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059d89124b3184ed0800000000000000
+      internalID: -2429670334587676336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_18
+      rect:
+        serializedVersion: 2
+        x: 5238
+        y: 810
+        width: 701
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d84626a966949c20800000000000000
+      internalID: 3212357814725265620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_19
+      rect:
+        serializedVersion: 2
+        x: 6518
+        y: 810
+        width: 701
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34adcbf4fc2d29590800000000000000
+      internalID: -7668835427620693437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_20
+      rect:
+        serializedVersion: 2
+        x: 7798
+        y: 810
+        width: 701
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933d371a606520c80800000000000000
+      internalID: -8358023371967704263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_21
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 83
+        width: 678
+        height: 531
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53280b5b7bc3695f0800000000000000
+      internalID: -750345528185683403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_22
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 83
+        width: 678
+        height: 531
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e08dbbc2a09c3070800000000000000
+      internalID: 8087498059727864035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nouveau projet_23
+      rect:
+        serializedVersion: 2
+        x: 2721
+        y: 83
+        width: 678
+        height: 531
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f32566e60d1e55a0800000000000000
+      internalID: -6530750494168243212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Nouveau projet_0: 986514420360409822
+      Nouveau projet_1: 4278639875923094968
+      Nouveau projet_10: -4849704844535457153
+      Nouveau projet_11: -7996450151783685537
+      Nouveau projet_12: -8993650203953133527
+      Nouveau projet_13: 1959296270305861536
+      Nouveau projet_14: -5795855876013149233
+      Nouveau projet_15: 946908578935909856
+      Nouveau projet_16: -9168503882544712565
+      Nouveau projet_17: -2429670334587676336
+      Nouveau projet_18: 3212357814725265620
+      Nouveau projet_19: -7668835427620693437
+      Nouveau projet_2: 6405892799944636302
+      Nouveau projet_20: -8358023371967704263
+      Nouveau projet_21: -750345528185683403
+      Nouveau projet_22: 8087498059727864035
+      Nouveau projet_23: -6530750494168243212
+      Nouveau projet_3: -3394022573567773492
+      Nouveau projet_4: -7202442912854505028
+      Nouveau projet_5: 3292117172918881374
+      Nouveau projet_6: 6029197909988020824
+      Nouveau projet_7: 4639084185539032571
+      Nouveau projet_8: -8598610120182331439
+      Nouveau projet_9: 3656166238436800228
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
